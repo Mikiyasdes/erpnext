@@ -1,0 +1,3 @@
+[submodule "erpnext/accounts"]
+	path = erpnext/accounts
+	url = https://github.com/Mikiyasdes/nexerp-accounting.git
